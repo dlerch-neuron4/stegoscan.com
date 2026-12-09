@@ -1,0 +1,199 @@
+{
+  "models": [
+    {
+      "id": "effnetb0-A-alaska2-hill",
+      "name": "effnetb0-A-alaska2-hill",
+      "network": "effnetb0",
+      "url": "models/effnetb0-A-alaska2-hill/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "13bb4fc78410c852e9c2f41fce34d0b49d13ef7ddb156ca5abfcee998b129cac",
+      "source": "effnetb0-A-alaska2-hill.h5",
+      "source_sha256": "396043113c9a68dd85fba8a205ae5c7f8abd7873f3fc82c7e4a9f3950de8c4c9"
+    },
+    {
+      "id": "effnetb0-A-alaska2-juniw",
+      "name": "effnetb0-A-alaska2-juniw",
+      "network": "effnetb0",
+      "url": "models/effnetb0-A-alaska2-juniw/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "17700550becb3728fba8948361eefee52e021c79093e4224c0cae399ea87fb60",
+      "source": "effnetb0-A-alaska2-juniw.h5",
+      "source_sha256": "17ce5501664d40c794356511a5346dd871cc62b8f25427a341677f63d03041a7"
+    },
+    {
+      "id": "effnetb0-A-alaska2-lsbm",
+      "name": "effnetb0-A-alaska2-lsbm",
+      "network": "effnetb0",
+      "url": "models/effnetb0-A-alaska2-lsbm/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "a506b6eb7a62ae2d02fa1457a52191fdad14de69bdcd2c1d6ed33c7ddd17af3d",
+      "source": "effnetb0-A-alaska2-lsbm.h5",
+      "source_sha256": "ecfb2ad6ec5686032a4f081e9532ff0788b7fd04f594e787925089ebfa1b627b"
+    },
+    {
+      "id": "effnetb0-A-alaska2-lsbr",
+      "name": "effnetb0-A-alaska2-lsbr",
+      "network": "effnetb0",
+      "url": "models/effnetb0-A-alaska2-lsbr/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "76e95766c5960e98326b3f52ab4b4757dfa32e699036cec29f4df690a2c93af7",
+      "source": "effnetb0-A-alaska2-lsbr.h5",
+      "source_sha256": "ce1812dd133cde2309fd75a4d96582bd6357d9dc3e3d9b70f69b8e1a02bf8e55"
+    },
+    {
+      "id": "effnetb0-A-alaska2-nsf5",
+      "name": "effnetb0-A-alaska2-nsf5",
+      "network": "effnetb0",
+      "url": "models/effnetb0-A-alaska2-nsf5/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "5533cf640cc86ef60d2447e07d799e4a898080dbc803818c28ce0f07d651b03a",
+      "source": "effnetb0-A-alaska2-nsf5.h5",
+      "source_sha256": "1f4f55626fe76538877cd944dd8234acf0c1a510c48405e1cb06ec532ec3b30c"
+    },
+    {
+      "id": "effnetb0-A-alaska2-steghide",
+      "name": "effnetb0-A-alaska2-steghide",
+      "network": "effnetb0",
+      "url": "models/effnetb0-A-alaska2-steghide/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "1aabf7459a9a19388a20b2fec7d7394a193999e094f9b3edc41a80b490a440a3",
+      "source": "effnetb0-A-alaska2-steghide.h5",
+      "source_sha256": "de4f7aa2fb7d6186f2b204e207b57e50fa7aabc96529211de0edac4177abac7e"
+    },
+    {
+      "id": "effnetb0-A-alaska2-uniw",
+      "name": "effnetb0-A-alaska2-uniw",
+      "network": "effnetb0",
+      "url": "models/effnetb0-A-alaska2-uniw/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "98f4209f0349fd193036eac1d7272f1f39a29567068beefffb4b477beb637be2",
+      "source": "effnetb0-A-alaska2-uniw.h5",
+      "source_sha256": "40694334ce53af3c13e06234190ee67c70fdcd61e18b968816da4bda07921ed5"
+    },
+    {
+      "id": "effnetb0-B-alaska2-hill",
+      "name": "effnetb0-B-alaska2-hill",
+      "network": "effnetb0",
+      "url": "models/effnetb0-B-alaska2-hill/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "da18a222d1904b5971edd69e15956d985f3230c88316271a668e709f6f9ac147",
+      "source": "effnetb0-B-alaska2-hill.h5",
+      "source_sha256": "8feadca699ff23368f8a17a49a3da152434ec723fa87fd72d5e139a1a20613c4"
+    },
+    {
+      "id": "effnetb0-B-alaska2-juniw",
+      "name": "effnetb0-B-alaska2-juniw",
+      "network": "effnetb0",
+      "url": "models/effnetb0-B-alaska2-juniw/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "7d69c7fb62515b34329f9a7bc08e87a86612cb030ecf5f56878c5dd7e6eef04f",
+      "source": "effnetb0-B-alaska2-juniw.h5",
+      "source_sha256": "61a149513f5e0277be27bafcb3f825525c24827d7c70dde946b89775ad6f15cc"
+    },
+    {
+      "id": "effnetb0-B-alaska2-lsbm",
+      "name": "effnetb0-B-alaska2-lsbm",
+      "network": "effnetb0",
+      "url": "models/effnetb0-B-alaska2-lsbm/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "6adf07cc1dcf211c0a04d5400f7f5e55ddaa5839f59f07a6f64d29a4311c92f0",
+      "source": "effnetb0-B-alaska2-lsbm.h5",
+      "source_sha256": "eb58e01e509d405caf0c545788dc36021dc96b99d0796c11915ccedc11db374c"
+    },
+    {
+      "id": "effnetb0-B-alaska2-nsf5",
+      "name": "effnetb0-B-alaska2-nsf5",
+      "network": "effnetb0",
+      "url": "models/effnetb0-B-alaska2-nsf5/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "7d353ab405972d503db0697124a0bc673501c05d283d8a7a8d18bb8740f9dae8",
+      "source": "effnetb0-B-alaska2-nsf5.h5",
+      "source_sha256": "883dcded1ae405ca642f60089dd1c68d8ba486f3e7e109e06ca0a23780289330"
+    },
+    {
+      "id": "effnetb0-B-alaska2-steghide",
+      "name": "effnetb0-B-alaska2-steghide",
+      "network": "effnetb0",
+      "url": "models/effnetb0-B-alaska2-steghide/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "71a095ba063d14b41746776551954e45fa54b54268dc97f33f961fb26cf1c3e5",
+      "source": "effnetb0-B-alaska2-steghide.h5",
+      "source_sha256": "e05038435497841aa66f372b52ba9441ee952c1149f390ba12a9a18145dee66a"
+    },
+    {
+      "id": "effnetb0-B-alaska2-uniw",
+      "name": "effnetb0-B-alaska2-uniw",
+      "network": "effnetb0",
+      "url": "models/effnetb0-B-alaska2-uniw/model.json",
+      "format": "graph-model",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "sha256": "a22ea2e8a0e08acfd60a64c87ea3c70c97afbf42e473a6255a48557aa3b666db",
+      "source": "effnetb0-B-alaska2-uniw.h5",
+      "source_sha256": "74a1a1b5521ef42b8b16edd609db281519a2df4ec98b159d0a219500247ac1b1"
+    }
+  ]
+}
