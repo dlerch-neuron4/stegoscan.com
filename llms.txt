@@ -1,0 +1,34 @@
+# StegoScan
+
+> Free web tool for steganalysis: it analyzes JPEG and PNG images in the browser and estimates whether they contain a message hidden with steganography. Images are never uploaded to a server.
+
+Made by Neuron4. StegoScan is the browser implementation of the methods of Aletheia (https://github.com/daniellerch/aletheia), the open source steganalysis toolbox, with the same methods, thresholds and results.
+
+## What it does
+
+- One image: runs every method, including the trained models, and shows the details of each result.
+- Folder: runs the quick checks, without models, on every image of a folder and lists the ones with findings, with a CSV export.
+- Report: PDF or JSON with the results, the file fingerprints (MD5, SHA-1, SHA-256), the models used and how to read them.
+- Free, no account needed. The analysis runs locally with TensorFlow.js and WebAssembly.
+
+## Methods
+
+- Models, JPEG domain: Steghide, F5/nsF5, J-UNIWARD.
+- Models, spatial domain (uncompressed images): LSB replacement, LSB matching, HILL, S-UNIWARD.
+- Checks without a model: data after the end of the image, metadata and encoder signatures, messages in the LSBs (including OpenStego and SilentEye), transparent pixels and alpha channel, JPEG compatibility, robust steganography (QIM), LSB matching in synthetic images, F5 calibration, Steghide without the passphrase.
+- Inspection without a verdict: bit planes and high-pass filter.
+
+## Limits
+
+- StegoScan is in beta. Results are estimates, not proof, and should be reviewed before making a decision.
+- An image without findings may still contain data hidden with a method or settings the tool does not cover.
+- It is meant to detect hidden data, not to recover it. The content can be downloaded only in a few simple cases, such as a message found in the LSBs.
+
+## How to cite
+
+D. Lerch-Hostalot and D. Megías. Aletheia: an open-source toolbox for steganalysis. Journal of Open Source Software, 9(93), 5982, 2024. https://doi.org/10.21105/joss.05982
+
+## Pages
+
+- [Tool](https://stegoscan.com/): analyze an image or a folder.
+- [Aletheia](https://github.com/daniellerch/aletheia): the open source toolbox behind StegoScan.
